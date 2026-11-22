@@ -14,6 +14,8 @@ keybinds preset="unlock-first" primary="Ctrl" secondary="Alt Shift" unlock="Ctrl
         bind "Alt Shift o" { GoToNextTab; }
         bind "Alt Shift p" { ToggleTab; }
         bind "Alt Shift r" { NewPane "right"; }
+        bind "Alt Shift w" { CloseTab; }
+        bind "Alt Shift x" { CloseFocus; }
         bind "Alt Shift z" { ToggleFocusNoUiFullscreen; }
         bind "Ctrl j" { WriteChars "\r"; } // Force 'newline' on Windows
     }

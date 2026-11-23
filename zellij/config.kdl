@@ -1,6 +1,5 @@
 default_layout "compact"
 show_startup_tips false
-theme "ao"
 keybinds preset="unlock-first" primary="Ctrl" secondary="Alt Shift" unlock="Ctrl Space" {
     locked {
         bind "Alt Shift d" { NewPane "down"; }
@@ -29,25 +28,4 @@ terminal {
     font_size 10
     opacity 0.8
     paste_keys "Ctrl Shift v" "Shift Insert" "Super v" "Alt Shift v"
-    theme {
-        foreground "#c0c0d3"
-        background "#02030a"
-        cursor "#00a0a0"
-        black "#0c0c0c"
-        red "#ee2244"
-        green "#449933"
-        yellow "#ee9944"
-        blue "#0066dd"
-        magenta "#bb55dd"
-        cyan "#229999"
-        white "#bbbbbb"
-        bright_black "#777777"
-        bright_red "#ff5577"
-        bright_green "#77cc66"
-        bright_yellow "#ffdd88"
-        bright_blue "#5599ff"
-        bright_magenta "#dd77ee"
-        bright_cyan "#00bbbb"
-        bright_white "#ffffff"
-    }
 }

@@ -27,5 +27,6 @@ terminal {
     copy_keys "Ctrl Shift c" "Alt Insert" "Super c" "Alt Shift c"
     font_size 10
     opacity 0.8
+    opacity_mode "everything"
     paste_keys "Ctrl Shift v" "Shift Insert" "Super v" "Alt Shift v"
 }

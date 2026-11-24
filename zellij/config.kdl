@@ -26,6 +26,7 @@ keybinds preset="unlock-first" primary="Ctrl" secondary="Alt Shift" unlock="Ctrl
 terminal {
     copy_keys "Ctrl Shift c" "Alt Insert" "Super c" "Alt Shift c"
     font_size 10
+    font_weight "semibold"
     opacity 0.8
     opacity_mode "everything"
     paste_keys "Ctrl Shift v" "Shift Insert" "Super v" "Alt Shift v"

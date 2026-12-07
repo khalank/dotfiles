@@ -1,0 +1,14 @@
+layout {
+
+    default_tab_template {
+        children
+        pane size=1 { plugin location="compact-bar"; }
+    }
+
+    tab split_direction="vertical" {
+        pane
+        pane size="33%"
+        pane size="33%"
+    }
+
+}

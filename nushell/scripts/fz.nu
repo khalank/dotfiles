@@ -16,7 +16,7 @@ export-env {
 	}
 }
 
-export alias bat = ^bat --color=always
+export alias bat = ^bat --color=always --sanitize=always
 export alias fd = ^fd --hidden --no-require-git --path-separator=/
 export alias fzf = ^fzf --with-shell $'nu --config ($CURRENT_SCRIPT) --commands'
 
@@ -38,7 +38,7 @@ def preview-file [p: path] {
 		{e: 'gz', s: $s} if $s ends-with '.tar' => { preview-archive $p }
 		{e: 'tar'} => { preview-archive $p }
 		{e: 'zip'} => { preview-archive $p }
-		$_ => { bat $p }
+		$_ => { bat --number -- $p }
 	}
 }
 
@@ -70,7 +70,7 @@ export def --wrapped grep-files [...args] {
 		--bind='alt-p:change-preview-window(25%|75%|)'
 		--delimiter=:
 		--preview-window='50%,bottom,border-top,+{2}/2'
-		--preview='bat --color=always --pager=never --highlight-line={2} -- {1}'
+		--preview='bat --number --highlight-line={2} -- {1}'
 	'#
 	let selection = with-env {FZF_DEFAULT_OPTS: $fzf_opts} {
 		rg --color=always --column --no-heading --with-filename ...$args

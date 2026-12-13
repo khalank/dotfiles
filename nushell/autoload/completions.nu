@@ -4,7 +4,7 @@ use hotkeys.nu
 # Trigger completions using hotkeys (e.g. `<Alt-z> u f`).
 def complete-from-hotkeys []: nothing -> nothing {
 	let select = {||
-		fzf --border horizontal --height 33% --preview 'preview {}'
+		fzf --border horizontal --height 50% --preview 'preview {}'
 		| lines
 		| each {|p| '`' + $p + '`' }
 		| str join ' '
